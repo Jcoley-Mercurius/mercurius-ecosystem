@@ -4,39 +4,46 @@ Discovery initiatives, not approved implementation work. A workstream produces d
 
 No earlier ME-numbered workstreams were found on 2026-12-09, so there is nothing to trace back to. Related product-level work is referenced in each row.
 
-Status values: **Not started**, **Seeded** (inputs gathered), **In discovery**, **Decided**, **Deferred**.
+Status values: **Not started**, **Seeded** (inputs gathered), **In discovery**, **Validating** (discovery done for now; waiting on evidence from Track B), **Decided**, **Deferred** (DEC-ME-060).
+
+**Track** (DEC-ME-059): **A** = corporate discovery in Grill Me sessions; **B** = commercial execution and validation, tracked as `[Track B]` GitHub Issues. A decided individual record does not close a workstream; a workstream closes when its **Close when** criterion is met.
 
 ## Sequence
 
-Confirmed by the founder on 2026-12-09 (DEC-ME-031).
+Confirmed by the founder on 2026-12-09 (DEC-ME-031); order after the commercial core amended on 2026-12-10 (DEC-ME-061).
 
-| Wave | Workstreams | Why this order |
+| Step | Workstreams | Why this order |
 |---|---|---|
-| 1. Direction | ME-02, ME-01, ME-14 (baseline only: fill the private KPI spreadsheet, DEC-ME-030) | Segment choice and the revenue baseline shape everything else. Mostly decided on 2026-12-09. |
-| 2. Commercial core | ME-09, ME-10, ME-12, then ME-11 | Catalog and economics before compensation; the Sales Partner Program stays last. |
-| Alongside (in their own repositories) | ME-06 (Marketplace Phases 7–9), ME-07 (HOA release, demo pilot, Lee County scoping), ME-08 (Quote Tool reassessment) | Already committed engineering; they do not wait for a wave. |
-| 3. Consumer | ME-04, ME-05, homeowner side of Quote Tool (HYP-008) | After Marketplace R1: consumer revenue depends on bookings. |
-| 4. Organization and systems | ME-13, ME-15, ME-16, ME-17, ME-18, ME-03 | Staffing, architecture and system changes follow validated commercial needs; the roadmap synthesizes. |
+| 1. Direction | ME-02, ME-01, ME-14 (baseline only: fill the private KPI spreadsheet, DEC-ME-030; created 2026-12-10, EV-024; figures pending, OQ-011) | Segment choice and the revenue baseline shape everything else. Mostly decided on 2026-12-09. |
+| 2. Commercial core | ME-09, ME-10, ME-12 | Catalog and economics first. Decided for the Solutions Packages; now **Validating** through Track B. |
+| 3. Sales Partner Program | ME-11 | Next by DEC-ME-031. Design now; recruitment at the evidence gate (DEC-ME-062). |
+| 4. Consumer direction | ME-04 | Discovery now; implementation and commercialization after R1 (DEC-ME-061, EV-025). |
+| 5. Commercial System | ME-16, starting with MCS v0 | Assembles commercial decisions already made; MPS, MDS and MTS changes need separate approval. |
+| 6. Finance and organization | ME-14, ME-13 | Financial model once the baseline is entered; organizational stages and hiring-readiness criteria, no hiring. |
+| 7. Intelligence, platform, workflow, memory | ME-05, ME-15, ME-17, ME-18 | ME-05 and ME-15 follow ME-04 and ME-08 direction. |
+| 8. Close and synthesize | ME-01, ME-02, then ME-03 | Brand architecture and secondary segments, then the master roadmap. |
+| Alongside (in their own repositories) | ME-06 (Marketplace Phases 7–9), ME-07 (HOA release, demo pilot, Lee County scoping), ME-08 (Quote Tool reassessment) | Already committed engineering; they do not wait for a step. |
+| Alongside (Track B) | Vendor motion, Founding Clients, delivery | Runs throughout; 6-week review 2027-01-21 (DEC-ME-052). |
 
 ## Register
 
-| ID | Workstream | Status | Depends on | Inputs and related records |
-|---|---|---|---|---|
-| ME-01 | Corporate vision and brand architecture | In discovery | — | DEC-ME-001, 003, 029; EV-020; OQ-020, OQ-021, OQ-024 |
-| ME-02 | Customer segments and market opportunities | In discovery | — | DEC-ME-013, DEC-ME-025, DEC-ME-027 |
-| ME-03 | Expansion and strategic roadmap | Not started | All others | EV-003 (R0/R1/R2 gates) |
-| ME-04 | Mercurius Connect and consumer retention | Seeded | ME-02 | DEC-ME-003; HYP-002; OQ-001; EV-015 |
-| ME-05 | Proactive intelligence and Smart Scan | Not started | ME-04 | HYP-002 |
-| ME-06 | Marketplace commerce | Seeded | ME-02 | DEC-ME-002; HYP-001; EV-002 to EV-006; OQ-012 |
-| ME-07 | Mercurius Communities | In discovery | ME-02, ME-10 | DEC-ME-014, DEC-ME-028, DEC-ME-054; HYP-010; HYP-003; OQ-002, OQ-014 to OQ-017, OQ-023; EV-008 to EV-010 |
-| ME-08 | Tools and software portfolio | Seeded | ME-02 | DEC-ME-015 to DEC-ME-018; HYP-008; EV-011, EV-017, EV-018; OQ-008; DEC-ME-022, DEC-ME-027 |
-| ME-09 | Solutions and unified commercial catalog | In discovery | ME-02 | DEC-ME-004, DEC-ME-015, DEC-ME-023, DEC-ME-024, DEC-ME-032 to DEC-ME-039; EV-021; OQ-022, OQ-025, OQ-026; HYP-004; OQ-007; EV-012 |
-| ME-10 | Pricing, packaging and Commercial Product Records | In discovery | ME-09, ME-14 | DEC-ME-005, DEC-ME-040 to DEC-ME-049; EV-022; EV-004, EV-006 |
-| ME-11 | Sales Partner Program | Not started | ME-09, ME-10, ME-14 | DEC-ME-010 (no history; scope from scratch); HYP-005, HYP-009 |
-| ME-12 | Go-to-market and distribution | In discovery | ME-02, ME-09 | DEC-ME-050 to DEC-ME-055; EV-013, EV-023; OQ-027 |
-| ME-13 | Organizational structure and staffing | Not started | ME-14 | — |
-| ME-14 | Finance, unit economics and bootstrap strategy | Not started | — | DEC-ME-025, DEC-ME-026 (KPIs), DEC-ME-030 (where numbers live); HYP-001, HYP-006; OQ-011, OQ-012, OQ-022 |
-| ME-15 | Shared platform and integration architecture | Not started | ME-04, ME-07, ME-08 | EV-009 (HOA does not book through Marketplace) |
-| ME-16 | MPS, MDS, MTS and MCS evolution | Seeded | ME-10 | DEC-ME-006; OQ-005, OQ-009 |
-| ME-17 | Agents MD and Matt Pocock workflow integration | Seeded | — | DEC-ME-008, 009, 012; HYP-007; OQ-010 |
-| ME-18 | Institutional memory and future agentic systems | Seeded | — | This repository's structure (DEC-ME-007) |
+| ID | Workstream | Track | Status | Depends on | Close when | Inputs and related records |
+|---|---|---|---|---|---|---|
+| ME-01 | Corporate vision and brand architecture | A | In discovery | — | Brand and product architecture decided, including how products are presented (OQ-021, OQ-024, OQ-020) | DEC-ME-001, 003, 029; EV-020; OQ-020, OQ-021, OQ-024 |
+| ME-02 | Customer segments and market opportunities | A | In discovery | — | 2027 secondary segments ranked after the Anchor Customer | DEC-ME-013, DEC-ME-025, DEC-ME-027, DEC-ME-051, DEC-ME-055 |
+| ME-03 | Expansion and strategic roadmap | A | Not started | All others | Master roadmap approved; GitHub Project set up (DEC-ME-007) | EV-003 (R0/R1/R2 gates) |
+| ME-04 | Mercurius Connect and consumer retention | A | Seeded | ME-02 | Connect strategy and roadmap decided, including OQ-001 | DEC-ME-003, DEC-ME-061 (discovery now); HYP-002; OQ-001; EV-015, EV-025 |
+| ME-05 | Proactive intelligence and Smart Scan | A | Not started | ME-04 | Smart Scan direction and a validation experiment decided | HYP-002 |
+| ME-06 | Marketplace commerce | A, B | Seeded | ME-02 | Marketplace's role in catalog, finance and Connect recorded; R1 reached in its own repository | DEC-ME-002; HYP-001; EV-002 to EV-006; OQ-012 |
+| ME-07 | Mercurius Communities | A, B | In discovery | ME-02, ME-10 | Demo pilot results in; HOA price, Referral Fee and counsel review settled for a live pilot | DEC-ME-014, DEC-ME-016, DEC-ME-028, DEC-ME-054; HYP-010; HYP-003; OQ-002, OQ-014 to OQ-017, OQ-023; EV-008 to EV-010 |
+| ME-08 | Tools and software portfolio | A, B | Seeded | ME-02 | Tools portfolio and roadmap decided; Quote Tool sellable at R1 | DEC-ME-015, DEC-ME-016, DEC-ME-018 to DEC-ME-022, DEC-ME-025, DEC-ME-027, DEC-ME-053 (DEC-ME-017 superseded); HYP-008; EV-011, EV-017, EV-018; OQ-008, OQ-020 |
+| ME-09 | Solutions and unified commercial catalog | B | Validating | ME-02 | Custom software and AI automation record approved; client cap set (OQ-022) | DEC-ME-004, DEC-ME-015, DEC-ME-023, DEC-ME-024, DEC-ME-032 to DEC-ME-039, DEC-ME-047, DEC-ME-053; EV-021; OQ-022, OQ-025, OQ-026; HYP-004; OQ-007; EV-012 |
+| ME-10 | Pricing, packaging and Commercial Product Records | B | Validating | ME-09, ME-14 | Founding Client hours logged and Package prices re-checked (DEC-ME-044) | DEC-ME-005, DEC-ME-040 to DEC-ME-049, DEC-ME-056, DEC-ME-057; catalog/README.md; EV-022; EV-004, EV-006 |
+| ME-11 | Sales Partner Program | A | In discovery | ME-09, ME-10, ME-14 | Program design approved, legal and tax review done, gate met (DEC-ME-062) | DEC-ME-010 (no history; scope from scratch), DEC-ME-062 (design now, recruitment at the gate), DEC-ME-031 (after the commercial core), DEC-ME-043 and DEC-ME-046 (partners cannot waive minimums or discount), DEC-ME-048 (sales-facing view), DEC-ME-052 (6-week data); HYP-005, HYP-009 |
+| ME-12 | Go-to-market and distribution | B | Validating | ME-02, ME-09 | 6-week review held (2027-01-21) and the motion kept, changed or stopped | DEC-ME-050 to DEC-ME-055, DEC-ME-058; EV-013, EV-023, EV-024; OQ-027 |
+| ME-13 | Organizational structure and staffing | A | Not started | ME-14 | Organizational roadmap with hiring-readiness criteria approved | — |
+| ME-14 | Finance, unit economics and bootstrap strategy | A | Seeded | — | Baseline entered; conservative, base and aggressive models approved | DEC-ME-025, DEC-ME-026 (KPIs), DEC-ME-030 (where numbers live); EV-024 (KPI spreadsheet); HYP-001, HYP-006; OQ-011, OQ-012, OQ-022, OQ-025 |
+| ME-15 | Shared platform and integration architecture | A | Not started | ME-04, ME-07, ME-08 | Integration principles and a data-ownership map approved | EV-009 (HOA does not book through Marketplace) |
+| ME-16 | MPS, MDS, MTS and MCS evolution | A | Seeded | ME-10 | MCS v0 approved; MPS, MDS and MTS improvement backlogs agreed | DEC-ME-006, DEC-ME-061 (MCS v0 next after ME-04); MCS parts already decided: DEC-ME-045 (record fields), DEC-ME-046 (discount authority), DEC-ME-048 (where records live), DEC-ME-049 (readiness); OQ-005, OQ-009 |
+| ME-17 | Agents MD and Matt Pocock workflow integration | A | Seeded | — | Agents MD and workflow decisions recorded (HYP-007, OQ-010) | DEC-ME-008, 009, 012; HYP-007; OQ-010 |
+| ME-18 | Institutional memory and future agentic systems | A | Seeded | — | Institutional memory and agentic-readiness framework approved | This repository's structure (DEC-ME-007) |
