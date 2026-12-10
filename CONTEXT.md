@@ -19,8 +19,12 @@ _Avoid_: Business unit, company, subsidiary
 The division that is the central commerce and transaction engine for residential services: discovery, requests, quotes, bookings, payments and repeat bookings between consumers and vendors.
 
 **Mercurius Connect**:
-The consumer-facing division for acquiring, activating and retaining consumers through ongoing home utility. The founder-approved name direction replacing or evolving DNA Home.
-_Avoid_: DNA Home
+The homeowner-facing division and long-term product experience: property intelligence, proactive home management, maintenance and planning, connecting homeowners to the rest of Mercurius. The home, not the single service transaction, is its persistent object. Its first building blocks are Marketplace's My Home and consumer Credits. Replaces or evolves DNA Home and DNA Home Pro.
+_Avoid_: DNA Home, DNA Home Pro, Harbor Club (outdated)
+
+**Home Record**:
+The persistent record of one home in Mercurius Connect: its services, Vendors, dates, equipment and warranties. It belongs to the home; the current homeowner controls it and may pass its history to a buyer at sale.
+_Avoid_: Account, profile (for the home's record), DNA
 
 **Mercurius Communities**:
 The division for property and community management customers: HOAs, CAM managers, property managers, vacation-rental operators, rental owners and commercial property managers.

@@ -17,7 +17,7 @@ Confirmed by the founder on 2026-12-09 (DEC-ME-031); order after the commercial 
 | 1. Direction | ME-02, ME-01, ME-14 (baseline only: fill the private KPI spreadsheet, DEC-ME-030; created 2026-12-10, EV-024; figures pending, OQ-011) | Segment choice and the revenue baseline shape everything else. Mostly decided on 2026-12-09. |
 | 2. Commercial core | ME-09, ME-10, ME-12 | Catalog and economics first. Decided for the Solutions Packages; now **Validating** through Track B. |
 | 3. Sales Partner Program | ME-11 | Design decided 2026-12-10 (DEC-ME-062 to DEC-ME-077); now **Validating**: rates, partner agreement and legal and tax review wait for the gate (DEC-ME-062). |
-| 4. Consumer direction | ME-04 | Discovery now; implementation and commercialization after R1 (DEC-ME-061, EV-025). |
+| 4. Consumer direction | ME-04 | Direction and stages decided 2026-12-10 (DEC-ME-078 to DEC-ME-085); now **Validating**: Stage 1 opens after R1 (DEC-ME-085). |
 | 5. Commercial System | ME-16, starting with MCS v0 | Assembles commercial decisions already made; MPS, MDS and MTS changes need separate approval. |
 | 6. Finance and organization | ME-14, ME-13 | Financial model once the baseline is entered; organizational stages and hiring-readiness criteria, no hiring. |
 | 7. Intelligence, platform, workflow, memory | ME-05, ME-15, ME-17, ME-18 | ME-05 and ME-15 follow ME-04 and ME-08 direction. |
@@ -32,7 +32,7 @@ Confirmed by the founder on 2026-12-09 (DEC-ME-031); order after the commercial 
 | ME-01 | Corporate vision and brand architecture | A | In discovery | — | Brand and product architecture decided, including how products are presented (OQ-021, OQ-024, OQ-020) | DEC-ME-001, 003, 029; EV-020; OQ-020, OQ-021, OQ-024 |
 | ME-02 | Customer segments and market opportunities | A | In discovery | — | 2027 secondary segments ranked after the Anchor Customer | DEC-ME-013, DEC-ME-025, DEC-ME-027, DEC-ME-051, DEC-ME-055 |
 | ME-03 | Expansion and strategic roadmap | A | Not started | All others | Master roadmap approved; GitHub Project set up (DEC-ME-007) | EV-003 (R0/R1/R2 gates) |
-| ME-04 | Mercurius Connect and consumer retention | A | Seeded | ME-02 | Connect strategy and roadmap decided, including OQ-001 | DEC-ME-003, DEC-ME-061 (discovery now); HYP-002; OQ-001; EV-015, EV-025 |
+| ME-04 | Mercurius Connect and consumer retention | A | Validating | ME-02 | Connect strategy and roadmap decided, including OQ-001 | DEC-ME-003, DEC-ME-061 (discovery now), DEC-ME-078 (direction), DEC-ME-079 (monetization principle), DEC-ME-080 (Harbor Club disregarded), DEC-ME-081 (first reason to return), DEC-ME-082 (first homeowners), DEC-ME-083 (home record principle), DEC-ME-084 (success measure), DEC-ME-085 (stages); OQ-033, OQ-034; EV-027; HYP-002, HYP-012; OQ-001 (closed); EV-015, EV-025 |
 | ME-05 | Proactive intelligence and Smart Scan | A | Not started | ME-04 | Smart Scan direction and a validation experiment decided | HYP-002 |
 | ME-06 | Marketplace commerce | A, B | Seeded | ME-02 | Marketplace's role in catalog, finance and Connect recorded; R1 reached in its own repository | DEC-ME-002; HYP-001; EV-002 to EV-006; OQ-012 |
 | ME-07 | Mercurius Communities | A, B | In discovery | ME-02, ME-10 | Demo pilot results in; HOA price, Referral Fee and counsel review settled for a live pilot | DEC-ME-014, DEC-ME-016, DEC-ME-028, DEC-ME-054; HYP-010; HYP-003; OQ-002, OQ-014 to OQ-017, OQ-023; EV-008 to EV-010 |
