@@ -29,7 +29,7 @@ Unresolved questions, who must answer, and what each blocks. Close an entry by l
 | OQ-008 | 2026-12-09 | Does a Route Tool build exist, and where? | Founder | Tools portfolio | ME-08 |
 | OQ-009 | 2026-12-09 | The MPS skill is installed only inside `home-school-haven`, not globally like MDS and MTS. Should it be installed globally? | Founder | Consistent MPS use | ME-16 |
 | OQ-010 | 2026-12-09 | Mercurius HOA's vendored skills read `GLOSSARY.md`; the global skills read `CONTEXT.md`. Align skill versions across repositories? | Founder | Workflow consistency | ME-17 |
-| OQ-011 | 2026-12-09 | What is the current revenue baseline: paying clients, monthly recurring revenue, one-time project revenue, and cost of delivery for the last 6–12 months? *Where it is kept is settled by DEC-ME-030 (private Drive spreadsheet; dated totals here). The figures are still to be entered.* | Founder | Every financial model | ME-14 |
+| OQ-011 | 2026-12-09 | What is the current revenue baseline: paying clients, monthly recurring revenue, one-time project revenue, and cost of delivery for the last 6–12 months? *Where it is kept is settled by DEC-ME-030; the spreadsheet exists (EV-024, Baseline tab). The figures are still to be entered.* | Founder | Every financial model | ME-14 |
 | OQ-012 | 2026-12-09 | When is Marketplace R1 (invited transactional beta) expected, and at what volume? *Partly answered 2026-12-09 (DEC-ME-021): the order is close Phase 7, then Phase 8, then bookings; no date or volume yet.* | Founder | Marketplace revenue in models | ME-06, ME-14 |
 
 ## Outside this initiative's scope, flagged for the founder
