@@ -106,6 +106,18 @@ _Avoid_: Custom package, project (alone)
 The founder's remote developer services sold on third-party platforms such as Fiverr and Upwork. Outside the Mercurius catalog; not a Solutions Offer.
 _Avoid_: Solutions (for this work), Custom Engagement
 
+**Sales Partner**:
+An independent 1099 contractor who sells Mercurius Offers to Vendors and is paid commission on revenue collected from the clients they bring. Not an employee and not an account manager.
+_Avoid_: Sales rep, account manager, agent (an agent is an AI agent)
+
+**Book of Business**:
+The clients a Sales Partner originated. The partner earns commission on every Offer those clients buy and on their Marketplace activation; Mercurius owns the client contract, delivery, support and billing. Keeping in touch with the book is the partner's choice, never a duty.
+_Avoid_: Accounts, portfolio, territory
+
+**House Account**:
+A Vendor or client Mercurius already has a relationship with, which is not open to Sales Partners unless the founder assigns it.
+_Avoid_: Protected lead, company account
+
 **Platform Fee**:
 On Mercurius Marketplace, the percentage of a booking's final service subtotal that Mercurius keeps, stamped on each booking.
 _Avoid_: Commission (in customer-facing use), take rate
