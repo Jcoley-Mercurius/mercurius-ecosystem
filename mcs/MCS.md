@@ -40,7 +40,8 @@ MCS is the authority for what Mercurius sells, at what price, through which chan
 - **Founding Clients:** capped at 3 per Package; they keep their price for 12 months. Package prices are re-checked against logged hours once the first 3 have finished the 3-month minimum; a change applies to new clients only. (DEC-ME-034, DEC-ME-044)
 - **Discounts:** only the founder, case by case, each recorded with its reason. Sales Partners never discount. (DEC-ME-046, DEC-ME-072)
 - **Custom Engagements:** the founder scopes and prices each one; the catalog shows only a starting guide with reference projects, clearly labelled when illustrative. (DEC-ME-024, DEC-ME-037)
-- *Open:* client cap for founder-delivered work (OQ-022).
+- **Margin target:** monthly Packages aim for 50% gross margin in a normal month; below 40% on real hours at the re-check, hours, scope or the new-client price must change. (DEC-ME-092)
+- **Client cap:** founder delivery capacity is 15–20 hours a week, set in hours rather than clients. (DEC-ME-093)
 
 ## 4. Standard terms
 
