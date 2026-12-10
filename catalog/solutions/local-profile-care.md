@@ -12,7 +12,7 @@ Commercial Product Record. Fields follow DEC-ME-045. Performance data lives in t
 | Owner | Founder |
 | Version | 1.0 |
 | Effective date | 2026-12-09 |
-| Approval status | **Draft record.** Price, terms and scope are approved (see Governance); the record as a whole awaits founder approval |
+| Approval status | **Approved** (DEC-ME-056) |
 
 ## Customer
 
@@ -70,8 +70,8 @@ Commercial Product Record. Fields follow DEC-ME-045. Performance data lives in t
 
 | Field | Value |
 |---|---|
-| Approving decisions | Scope DEC-ME-033, DEC-ME-034; price DEC-ME-040; terms DEC-ME-043; re-check DEC-ME-044; upgrades and readiness DEC-ME-049 |
-| Commercial readiness | **Not yet ready.** All mandatory fields are filled; the record awaits founder approval (DEC-ME-049) |
+| Approving decisions | Record DEC-ME-056; scope DEC-ME-033, DEC-ME-034; price DEC-ME-040; terms DEC-ME-043; re-check DEC-ME-044; upgrades and readiness DEC-ME-049 |
+| Commercial readiness | **Ready to sell** (DEC-ME-056). Costs are estimates until Founding Client hours replace them |
 | Evidence | EV-021 (prospect list and historical offers), EV-022 (market prices) |
 | Price re-check | After 3 Founding Clients finish their minimum; Founding Clients keep their price for 12 months (DEC-ME-044) |
 
@@ -80,3 +80,4 @@ Commercial Product Record. Fields follow DEC-ME-045. Performance data lives in t
 | Version | Date | Change | Decision |
 |---|---|---|---|
 | 1.0 | 2026-12-09 | First record | DEC-ME-048 |
+| 1.0 | 2026-12-09 | Record approved by the founder | DEC-ME-056 |

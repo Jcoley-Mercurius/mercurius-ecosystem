@@ -12,7 +12,7 @@ Commercial Product Record. Fields follow DEC-ME-045. Performance data lives in t
 | Owner | Founder |
 | Version | 1.0 |
 | Effective date | 2026-12-09 |
-| Approval status | **Draft record.** Price and terms are approved (see Governance); the record as a whole awaits founder approval |
+| Approval status | **Approved** (DEC-ME-056) |
 
 ## Customer
 
@@ -66,8 +66,8 @@ When included with a monthly Package, this cost is carried by that Package's mar
 
 | Field | Value |
 |---|---|
-| Approving decisions | Inclusion DEC-ME-035; price DEC-ME-040; terms DEC-ME-043; readiness DEC-ME-049 |
-| Commercial readiness | **Not yet ready.** Hosting stack open; the record awaits founder approval (DEC-ME-049) |
+| Approving decisions | Record DEC-ME-056; inclusion DEC-ME-035; price DEC-ME-040; terms DEC-ME-043; readiness DEC-ME-049 |
+| Commercial readiness | **Ready to sell** (DEC-ME-056). Delivery needs a hosting stack chosen before the first Mercurius-built site launches |
 | Evidence | EV-022 (local hosting-only $49; hosting plus edits most often $99) |
 
 ## Revision history
@@ -75,3 +75,4 @@ When included with a monthly Package, this cost is carried by that Package's mar
 | Version | Date | Change | Decision |
 |---|---|---|---|
 | 1.0 | 2026-12-09 | First record | DEC-ME-048 |
+| 1.0 | 2026-12-09 | Record approved by the founder | DEC-ME-056 |

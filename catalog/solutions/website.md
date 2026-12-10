@@ -10,9 +10,9 @@ Commercial Product Record. Fields follow DEC-ME-045. Performance data lives in t
 | Name | Website (working name, DEC-ME-033) |
 | Division | Mercurius Solutions |
 | Owner | Founder |
-| Version | 1.0 |
+| Version | 1.1 |
 | Effective date | 2026-12-09 |
-| Approval status | **Draft record.** Prices and scope are approved (see Governance); the record as a whole awaits founder approval |
+| Approval status | **Approved** (DEC-ME-056) |
 
 ## Customer
 
@@ -30,7 +30,7 @@ Commercial Product Record. Fields follow DEC-ME-045. Performance data lives in t
 | Exclusions | Copywriting beyond editing what the client supplies; logo or brand design; more than 5 pages; online booking or payments; e-commerce; the domain name (client-owned); hosting after launch (see Terms). Work beyond scope is sold separately (DEC-ME-042) |
 | Billing model | One-time |
 | Price | **Website $999; landing page $399** (DEC-ME-042) |
-| Terms | Hosting and upkeep are included while the client has Local Profile Care or Local SEO Growth; otherwise Hosting and Care (SOL-004) at $49 a month (DEC-ME-035, DEC-ME-040). Payment terms (deposit or on delivery) not yet set. Only the founder can discount (DEC-ME-046) |
+| Terms | Hosting and upkeep are included while the client has Local Profile Care or Local SEO Growth; otherwise Hosting and Care (SOL-004) at $49 a month (DEC-ME-035, DEC-ME-040). Website: 50% before work starts, 50% on delivery. Landing page: 100% before work starts (DEC-ME-057). Only the founder can discount (DEC-ME-046) |
 | Bundle eligibility | Yes, as an entry point to a monthly Package (DEC-ME-041) |
 
 ## Economics (estimates)
@@ -62,8 +62,8 @@ Commercial Product Record. Fields follow DEC-ME-045. Performance data lives in t
 
 | Field | Value |
 |---|---|
-| Approving decisions | Scope DEC-ME-033, DEC-ME-035; prices DEC-ME-042; hosting DEC-ME-035, DEC-ME-040; re-check DEC-ME-044; readiness DEC-ME-049 |
-| Commercial readiness | **Not yet ready.** Payment terms are open; the record awaits founder approval (DEC-ME-049) |
+| Approving decisions | Record DEC-ME-056; deposit DEC-ME-057; scope DEC-ME-033, DEC-ME-035; prices DEC-ME-042; hosting DEC-ME-035, DEC-ME-040; re-check DEC-ME-044; readiness DEC-ME-049 |
+| Commercial readiness | **Ready to sell** (DEC-ME-056, DEC-ME-057). Costs are estimates until Founding Client hours replace them |
 | Evidence | EV-022 (local "starting at" prices $1,000–$2,500) |
 | Price re-check | After 3 Founding Clients; Founding Clients keep their price for 12 months (DEC-ME-044) |
 
@@ -72,3 +72,5 @@ Commercial Product Record. Fields follow DEC-ME-045. Performance data lives in t
 | Version | Date | Change | Decision |
 |---|---|---|---|
 | 1.0 | 2026-12-09 | First record | DEC-ME-048 |
+| 1.0 | 2026-12-09 | Record approved by the founder | DEC-ME-056 |
+| 1.1 | 2026-12-09 | Deposit terms added | DEC-ME-057 |
