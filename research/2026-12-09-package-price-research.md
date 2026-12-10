@@ -172,4 +172,4 @@ Mixing proposals changes how the Packages sit against each other. A mid-mid pick
 - **We could not get Pricing for Scorpion, Hibu, RYNO, Podium, Birdeye or Yext from primary sources.** Any figure for them is secondary and unverified.
 - **Our scraping tool ran out of credits** before we could verify WebFX, Squawkia ($499 / $997 / $1,497 a month, scope unknown, excerpt only: https://squawkia.com/compare/scorpion/) and a few excerpts. These are left as secondary/unverified.
 - **Scope matching is approximate.** No competitor matches our drafts line for line. The main differences are review automation (By The Peer includes it and our draft does not), weekly versus 4 monthly posts, logos and hosting bundled into website prices, and Google Ads bundled into some SEO tiers.
-- **Not yet recorded in `registers/evidence.md`.** This task was limited to this one file. Evidence entries for the cited sources still need to be added.
+- Recorded in `registers/evidence.md` as EV-022.

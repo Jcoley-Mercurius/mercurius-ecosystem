@@ -22,7 +22,7 @@ Each product repository keeps authority over its own MPS, MDS and MTS records, d
 | MPS | Established, per product | Skill: `home-school-haven/.agents/skills/mercurius-product-system` only (not installed globally). Records: each product's `mps/` |
 | MDS | Established, per product | Skill: `~/.agents/skills/mercurius-design-system`. Records: each product's `mds/` |
 | MTS | Established, per product | Skill: `~/.agents/skills/mercurius-technology-system`. Records: each product's `mts/` |
-| MCS | **Approved framework, not yet written** (DEC-ME-006) | Will start in this repository; whether it later becomes separately versioned is OQ-005 |
+| MCS | **Approved framework, not yet written** (DEC-ME-006) | Will start in this repository; whether it later becomes separately versioned is OQ-005. Commercial Product Records: `catalog/`, indexed by `catalog/README.md` (DEC-ME-048) |
 | Agents MD | Established, per repository | Each repository's `AGENTS.md` (DEC-ME-009). Templates: `AGENTS-TEMPLATE.md` inside the MDS and MTS skills |
 
 ## Product repositories
