@@ -7,6 +7,10 @@ The company-level vocabulary shared across Mercurius divisions, products and ope
 **Mercurius**:
 The company as a whole, operating one ecosystem of divisions, products and shared functions.
 
+**Mercurius Solutions LLC**:
+The legal entity that operates Mercurius: it signs contracts and holds accounts. Not the same as the Mercurius Solutions division.
+_Avoid_: "Mercurius Solutions" alone when the legal entity is meant
+
 **Division**:
 One of the five strategic groupings of Mercurius products and services: Marketplace, Connect, Communities, Solutions, Tools. A division is not a legal entity, department, repository or infrastructure stack.
 _Avoid_: Business unit, company, subsidiary
@@ -24,11 +28,23 @@ The division for property and community management customers: HOAs, CAM managers
 **Mercurius HOA**:
 The first specialized product of Mercurius Communities, for Florida Chapter 720 homeowners' associations.
 
+**Mercurius Bid Desk**:
+The procurement Offer of Mercurius Communities: helping an association get, compare and choose Vendor bids. Mercurius HOA is its first implementation, and Mercurius Marketplace is one source of qualified Vendors. Inside Mercurius HOA, the workflow is called a Bid Request.
+_Avoid_: Managed contract service, bid management, procurement platform
+
+**Community Association Manager (CAM)**:
+A licensed manager who runs an association's day-to-day business as its agent. Mercurius HOA calls this person the Manager.
+_Avoid_: Property manager (a different Communities customer), admin
+
 **Mercurius Solutions**:
-The division selling business growth and technology services (for example SEO, Google Business Profile care, websites, managed advertising, custom software, AI integration).
+The division (not the legal entity) selling business growth and technology services (for example SEO, Google Business Profile care, websites, managed advertising, custom software, AI integration).
 
 **Mercurius Tools**:
-The division of modular software products, such as Route Tool, Quote Tool and Reimagine.
+The division of Modular Products, such as Route Tool, Quote Tool and Reimagine.
+
+**Modular Product**:
+A product that does one job very well (for example, quoting), sold on its own or in a bundle, then specialized for particular segments. It is narrow in the job it does, not in who it serves.
+_Avoid_: Platform, suite, all-in-one
 
 ## Operating systems
 
@@ -50,9 +66,29 @@ _Avoid_: Agent standard, agents manual
 
 ## Commercial
 
+**Anchor Customer**:
+The customer segment Mercurius sells to first in a given year, and whose needs win when they conflict with another segment's. Other segments are still served.
+_Avoid_: Target market, ICP
+
+**Vendor**:
+A home-service business that sells residential services to consumers or associations. Inside a product, that product's own definition governs.
+_Avoid_: Provider, contractor, pro
+
 **Commercial Product Record**:
 The commercial definition of one sellable product or service: identity, customer and value, offering, economics, delivery and governance, and performance. Distinct from an engineering specification and from marketing copy.
 _Avoid_: Product spec, SKU sheet
+
+**Offer**:
+One line in the Mercurius catalog: a Package, a Custom Engagement, a Tool subscription, or a bundle of them. Each Offer has a Commercial Product Record, and KPIs are measured per Offer.
+_Avoid_: SKU, product (when meaning a catalog line)
+
+**Package**:
+A Solutions offer with a fixed scope, standard deliverables and a set price, sold the same way to every client.
+_Avoid_: Plan, tier (unless naming a level within one Package)
+
+**Custom Engagement**:
+Solutions work scoped and priced for one client, such as custom sales work or custom workflows. It is offered alongside the Packages.
+_Avoid_: Custom package, project (alone)
 
 **Platform Fee**:
 On Mercurius Marketplace, the percentage of a booking's final service subtotal that Mercurius keeps, stamped on each booking.
@@ -60,4 +96,4 @@ _Avoid_: Commission (in customer-facing use), take rate
 
 **Referral Fee**:
 In Mercurius HOA, the percentage of a signed contract's first-year value that a referred Vendor pays Mercurius when selected. Never paid from Association funds.
-_Avoid_: Managed contract fee, platform fee
+_Avoid_: Managed contract fee, platform fee, commission

@@ -9,6 +9,7 @@ Classification: **Public** (in a public repository), **Internal** (private to Me
 | ID | Source | Location | Checked | Class | Supports |
 |---|---|---|---|---|---|
 | EV-001 | Master Initiative Brief V3.0 | `sources/2026-12-09-master-initiative-brief-v3.md` | 2026-12-09 | Internal | DEC-ME-001 to 006, 011, 012; HYP-001 to 007 |
+| EV-020 | Founder statement that Mercurius Solutions is the company's LLC name | Claude Code session, 2026-12-09 | 2026-12-09 | Internal | The legal entity is the LLC named Mercurius Solutions (exact registered form not yet confirmed). Supports DEC-ME-029, OQ-024. |
 
 ## Marketplace (`mercurius-marketplace-next`, `origin/main` @ `44ed5c6`)
 
@@ -34,6 +35,9 @@ Classification: **Public** (in a public repository), **Internal** (private to Me
 | ID | Source | Location | Checked | Class | What it shows |
 |---|---|---|---|---|---|
 | EV-011 | Tools repositories | `mercurius-quote-tool` (last commit 2026-07-26), `mercurius-reimagine` (single commit 2026-07-14), `mercurius-quote` (private, updated 2026-06-10) | 2026-12-09 | Public / Internal | Quote Tool and Reimagine exist as early builds. No Route Tool repository found. |
+| EV-017 | Commit activity on `origin/main` since 2026-11-25 | `git log` in each repository | 2026-12-09 | Public / Internal | Marketplace 278 commits; HOA 156; Quote Tool and Reimagine none (last commits 2026-07-26 and 2026-07-14). Engineering is going entirely to Marketplace and HOA. |
+| EV-018 | Tool maturity and Marketplace's Quote Tool gate | `mercurius-quote-tool` `app/` routes; `mercurius-reimagine` `AGENTS.md`; Marketplace `origin/main` `governance/LAYERED-LAUNCH-DECISION.md` line 36, `governance/PHASE-6-QUOTES.md` | 2026-12-09 | Public | Quote Tool (52 commits) is a Vendor business app: customers, properties, jobs, quotes, opportunities, team, storefront, messages, analytics. Reimagine (1 commit) turns a homeowner's photo into styled before/after images. Marketplace treats Quote Tool as a separate product, outside Marketplace quotes, but its layered launch decision keeps "separate R1-relative roadmap gates" for Quote Tool and Route Tool and bars presenting them as live in recruiting copy. |
+| EV-019 | Web scan for photo-based AI visualization tools | Web search; for example reimaginehome.ai, MyPoolDesigner.ai (Capterra listing), visualizee.ai, Pool Planner AI, several App Store "AI pool design" apps | 2026-12-09 | Public | The category is crowded. Some tools target pool and outdoor-living professionals (MyPoolDesigner.ai, Visualizee.ai), and a company called REimagineHome sells photo-based home and exterior redesign. Capability and pricing claims come from vendor marketing and are unverified. |
 
 ## Google Drive (owner: Mercurius)
 
