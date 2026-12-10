@@ -78,17 +78,33 @@ _Avoid_: Provider, contractor, pro
 The commercial definition of one sellable product or service: identity, customer and value, offering, economics, delivery and governance, and performance. Distinct from an engineering specification and from marketing copy.
 _Avoid_: Product spec, SKU sheet
 
+**Offer Catalog**:
+Everything Mercurius sells, across all five divisions, each Offer with its Commercial Product Record. The "unified catalog".
+_Avoid_: Catalog (alone), price list, service catalog
+
+**Service Catalog**:
+Mercurius Marketplace's catalog of homeowner services that Vendors perform, with Vendor-set prices. Marketplace's own definition governs.
+_Avoid_: Offer Catalog, catalog (alone)
+
 **Offer**:
-One line in the Mercurius catalog: a Package, a Custom Engagement, a Tool subscription, or a bundle of them. Each Offer has a Commercial Product Record, and KPIs are measured per Offer.
+One line in the Offer Catalog: a Package, a Custom Engagement, a Tool subscription, or a bundle of them. Each Offer has a Commercial Product Record, and KPIs are measured per Offer.
 _Avoid_: SKU, product (when meaning a catalog line)
 
 **Package**:
 A Solutions offer with a fixed scope, standard deliverables and a set price, sold the same way to every client.
 _Avoid_: Plan, tier (unless naming a level within one Package)
 
+**Founding Client**:
+One of the first clients of a Package, who receives its draft scope while every hour is logged so the scope can be set from real data.
+_Avoid_: Beta client, pilot client
+
 **Custom Engagement**:
 Solutions work scoped and priced for one client, such as custom sales work or custom workflows. It is offered alongside the Packages.
 _Avoid_: Custom package, project (alone)
+
+**Freelance Work**:
+The founder's remote developer services sold on third-party platforms such as Fiverr and Upwork. Outside the Mercurius catalog; not a Solutions Offer.
+_Avoid_: Solutions (for this work), Custom Engagement
 
 **Platform Fee**:
 On Mercurius Marketplace, the percentage of a booking's final service subtotal that Mercurius keeps, stamped on each booking.
