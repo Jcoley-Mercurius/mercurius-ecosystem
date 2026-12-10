@@ -1,0 +1,53 @@
+# Evidence register
+
+Sources that decisions and hypotheses rest on. Entries point to the source; they do not copy it. Each carries the date it was last checked.
+
+Classification: **Public** (in a public repository), **Internal** (private to Mercurius), **Confidential** (client or financial detail: reference only, never copy).
+
+## Founder sources
+
+| ID | Source | Location | Checked | Class | Supports |
+|---|---|---|---|---|---|
+| EV-001 | Master Initiative Brief V3.0 | `sources/2026-12-09-master-initiative-brief-v3.md` | 2026-12-09 | Internal | DEC-ME-001 to 006, 011, 012; HYP-001 to 007 |
+
+## Marketplace (`mercurius-marketplace-next`, `origin/main` @ `44ed5c6`)
+
+| ID | Source | Location | Checked | Class | What it shows |
+|---|---|---|---|---|---|
+| EV-002 | DEC-2026-067 and the 10% commission record | `governance/DECISION-LOG.md`; `governance/PILOT-COMMISSION-10.md`; `AGENTS.md` "Approved launch configuration" | 2026-12-09 | Public | The 10% standard / 5% promotional rate is approved policy, stamped per booking, prospective from migration `20261201001000`. Whether that migration was pushed to hosted was not checked. |
+| EV-003 | Layered launch decision | `governance/LAYERED-LAUNCH-DECISION.md` | 2026-12-09 | Public | R0 is public recruiting with no homeowner transactions; R1 is an invited transactional beta; R2 is wider opening. Quote Tool, Route Tool, My Home and a Commercial pilot have separate R1-relative gates. |
+| EV-004 | Plan Builder page | `governance/PLAN-BUILDER-PAGE.md` (TRACE-165) | 2026-12-09 | Public | `/plan-builder` is built; `PUBLIC_BOOKING_OPEN = false`; prices come only from the live catalog. |
+| EV-005 | Current handoff | `docs/agent/HANDOFF.md` (2026-12-09 entries) | 2026-12-09 | Public | Phase 7 not accepted; no booking or payment activation. |
+| EV-006 | Pricing governance | `governance/PRICING-FINANCE-REVIEW.md`, `PRICING-IMPROVEMENTS.md`, `PRICING-ROLLOUT.md`; DEC-2026-039, 046, 051 | 2026-12-09 | Public | Vendor-based pricing; catalog prices are reference defaults. Not yet reviewed for this repository. |
+| EV-007 | Agent roles | `AGENTS.md`, `CLAUDE.md` | 2026-12-09 | Public | Codex is architect and reviewer; Claude implements; merging to `main` deploys to production (DEC-2026-037). |
+
+## Communities (`mercurius-hoa`, `origin/main` @ `ae65abf`)
+
+| ID | Source | Location | Checked | Class | What it shows |
+|---|---|---|---|---|---|
+| EV-008 | HOA decision log | `docs/product/decisions.md` D-002, D-020 to D-034, D-040; Open: Association price | 2026-12-09 | Public | No pilot Association lined up; the Association pays for the product; Mercurius earns a vendor-paid Referral Fee on referred selections, rate unset; no in-app billing in the first release. |
+| EV-009 | ADR-0002 | `docs/adr/0002-hoa-work-is-contracted-directly-not-booked-on-marketplace.md` | 2026-12-09 | Public | HOA work never becomes a Marketplace booking; Association money never passes through Mercurius. |
+| EV-010 | Florida 720 legal items L-10, L-11 | `docs/legal/florida-720-sources.md` | 2026-12-09 | Public | Referral Fee conflict disclosure; kickback risk if any fee value or free/discounted product benefits a Manager. Counsel review is a gate before a live Association. |
+
+## Tools
+
+| ID | Source | Location | Checked | Class | What it shows |
+|---|---|---|---|---|---|
+| EV-011 | Tools repositories | `mercurius-quote-tool` (last commit 2026-07-26), `mercurius-reimagine` (single commit 2026-07-14), `mercurius-quote` (private, updated 2026-06-10) | 2026-12-09 | Public / Internal | Quote Tool and Reimagine exist as early builds. No Route Tool repository found. |
+
+## Google Drive (owner: Mercurius)
+
+Not yet read; listed as candidate evidence for the workstreams named.
+
+| ID | Title | Checked | Class | Candidate for |
+|---|---|---|---|---|
+| EV-012 | "Shared Operations — Mercurius & Freelance v1.1" (sheet, modified 2026-12-09); "GBP Outreach Prospects — SW Florida"; "Fiverr Gig Kit — Mercurius"; "Upwork Profile Kit — Mercurius"; "Freelance Pipeline" | 2026-12-09 | Confidential | ME-09, ME-14 (Solutions delivery and revenue evidence) |
+| EV-013 | "Mercurius Vendor Leads"; "Mercurius Vendor Go-Live Tracker"; "Mercurius Vendor Conversions"; "Vendor Feedback: Safe Family Garage Repair Objection (Oct 13, 2026)" | 2026-12-09 | Confidential | ME-06, ME-12 (vendor acquisition) |
+| EV-015 | "Loyalty Program"; "Mercurius_Harbor_Club_Loyalty_Guide"; "Mercurius_Loyalty_Program_Full_Deck"; "Project Helios Pricing"; "Project Helios- Founders Value Offer"; "Ai Features Roadmap"; "MERCURIUS SOLUTIONS: AI FEATURES GAP ANALYSIS & ENHANCEMENT REPORT" | 2026-12-09 | Internal | Historical proposals for ME-04, ME-05, ME-10 |
+
+## Searches with no result
+
+| ID | Search | Checked | Result |
+|---|---|---|---|
+| EV-014 | Local files and Google Drive for sales representative agreements, onboarding, Sales V1, commission ladders, residuals and Grok sales research | 2026-12-09 | None found. Founder confirmed none exist (DEC-ME-010). |
+| EV-016 | Local repositories and Drive for "Mercurius Connect", "DNA Home", "Bid Desk", "Seven Star" | 2026-12-09 | None found. "Spiffy Clean Canz" appears only as a Marketplace vendor (DECISION-LOG). |

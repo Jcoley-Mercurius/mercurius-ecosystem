@@ -1,0 +1,48 @@
+# Authority map
+
+Who decides what, and where the authoritative record lives. When two records conflict, stop and record the conflict in `registers/open-questions.md`; do not pick one silently.
+
+Verified as of **2026-12-09**.
+
+## What this repository owns
+
+- Corporate vision, brand and division architecture.
+- Cross-division commercial policy: catalog, packaging, Commercial Product Records, sales channels and sales compensation (the Mercurius Commercial System, MCS).
+- Company financial framework, organizational roadmap, cross-product roadmap and coordination.
+- The company glossary (`CONTEXT.md`) and the company decision, evidence and open-question registers.
+
+## What it does not own
+
+Each product repository keeps authority over its own MPS, MDS and MTS records, decision log, specifications, implementation, tests, migrations and releases. A company-level decision that changes a product becomes an issue and a reviewed pull request in that product's repository, approved under that repository's own rules.
+
+## Operating systems
+
+| System | Status | Where it lives |
+|---|---|---|
+| MPS | Established, per product | Skill: `home-school-haven/.agents/skills/mercurius-product-system` only (not installed globally). Records: each product's `mps/` |
+| MDS | Established, per product | Skill: `~/.agents/skills/mercurius-design-system`. Records: each product's `mds/` |
+| MTS | Established, per product | Skill: `~/.agents/skills/mercurius-technology-system`. Records: each product's `mts/` |
+| MCS | **Approved framework, not yet written** (DEC-ME-006) | Will start in this repository; whether it later becomes separately versioned is OQ-005 |
+| Agents MD | Established, per repository | Each repository's `AGENTS.md` (DEC-ME-009). Templates: `AGENTS-TEMPLATE.md` inside the MDS and MTS skills |
+
+## Product repositories
+
+All under GitHub account `Jcoley-Mercurius`.
+
+| Division | Repository | Visibility | Local path | Authorities to read |
+|---|---|---|---|---|
+| Marketplace | `mercurius-marketplace-next` | **Public** | `~/projects/mercurius-marketplace-next` (read `origin/main`; about 25 worktrees hold stale copies) | `AGENTS.md`; `governance/OWNER-APPROVALS.md`, `governance/CONFIGURATION-DECISIONS.md`, `governance/DECISION-LOG.md`; `mps/PROPOSED-MPS.md`; `mds/DESIGN-SYSTEM-BLUEPRINT.md`; `mts/TECHNOLOGY-BLUEPRINT.md`; `roadmap/MERCURIUS-REBUILD-ROADMAP.md` |
+| Marketplace (legacy) | `mercurius-marketplace` | Private | `~/projects/mercurius-marketplace` | Historical only |
+| Communities | `mercurius-hoa` | **Public** | `~/mercurius-hoa` | `AGENTS.md`; `docs/product/decisions.md`; `docs/adr/`; `docs/legal/florida-720-sources.md`; Wayfinder map issue #3 |
+| Tools | `mercurius-quote-tool` | Public | `~/projects/mercurius-quote` | `AGENTS.md` |
+| Tools | `mercurius-quote` | Private | — | Earlier Quote Tool; status unverified |
+| Tools | `mercurius-reimagine` | Public | `~/projects/mercurius-solutions` (folder name predates the division names) | `AGENTS.md` |
+| Tools | Route Tool | — | — | No repository found (OQ-008) |
+| Solutions | none | — | — | Working material in Google Drive (see `registers/evidence.md`) |
+
+Because the Marketplace and HOA repositories are public, company strategy, pricing analysis and compensation material must never be copied into them.
+
+## Coordination
+
+- Tracker: GitHub Issues on this repository.
+- A company-wide GitHub Project, **Mercurius Ecosystem Roadmap**, is deferred until the first Wayfinder map exists and the `gh` token has the `project` scope (DEC-ME-007).
