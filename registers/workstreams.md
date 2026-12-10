@@ -18,7 +18,7 @@ Confirmed by the founder on 2026-12-09 (DEC-ME-031); order after the commercial 
 | 2. Commercial core | ME-09, ME-10, ME-12 | Catalog and economics first. Decided for the Solutions Packages; now **Validating** through Track B. |
 | 3. Sales Partner Program | ME-11 | Design decided 2026-12-10 (DEC-ME-062 to DEC-ME-077); now **Validating**: rates, partner agreement and legal and tax review wait for the gate (DEC-ME-062). |
 | 4. Consumer direction | ME-04 | Direction and stages decided 2026-12-10 (DEC-ME-078 to DEC-ME-085); now **Validating**: Stage 1 opens after R1 (DEC-ME-085). |
-| 5. Commercial System | ME-16, starting with MCS v0 | Assembles commercial decisions already made; MPS, MDS and MTS changes need separate approval. |
+| 5. Commercial System | ME-16, starting with MCS v0 | MCS v0 approved 2026-12-10 (DEC-ME-087); now **Validating**: `[OS]` issues reviewed quarterly from April 2027, MCS v1 after 2027-01-21 (DEC-ME-089). |
 | 6. Finance and organization | ME-14, ME-13 | Financial model once the baseline is entered; organizational stages and hiring-readiness criteria, no hiring. |
 | 7. Intelligence, platform, workflow, memory | ME-05, ME-15, ME-17, ME-18 | ME-05 and ME-15 follow ME-04 and ME-08 direction. |
 | 8. Close and synthesize | ME-01, ME-02, then ME-03 | Brand architecture and secondary segments, then the master roadmap. |
@@ -44,6 +44,6 @@ Confirmed by the founder on 2026-12-09 (DEC-ME-031); order after the commercial 
 | ME-13 | Organizational structure and staffing | A | Not started | ME-14 | Organizational roadmap with hiring-readiness criteria approved | — |
 | ME-14 | Finance, unit economics and bootstrap strategy | A | Seeded | — | Baseline entered; conservative, base and aggressive models approved | DEC-ME-025, DEC-ME-026 (KPIs), DEC-ME-030 (where numbers live); EV-024 (KPI spreadsheet); HYP-001, HYP-006; OQ-011, OQ-012, OQ-022, OQ-025 |
 | ME-15 | Shared platform and integration architecture | A | Not started | ME-04, ME-07, ME-08 | Integration principles and a data-ownership map approved | EV-009 (HOA does not book through Marketplace) |
-| ME-16 | MPS, MDS, MTS and MCS evolution | A | Seeded | ME-10 | MCS v0 approved; MPS, MDS and MTS improvement backlogs agreed | DEC-ME-006, DEC-ME-061 (MCS v0 next after ME-04); MCS parts already decided: DEC-ME-045 (record fields), DEC-ME-046 (discount authority), DEC-ME-048 (where records live), DEC-ME-049 (readiness); OQ-005, OQ-009 |
+| ME-16 | MPS, MDS, MTS and MCS evolution | A, B | Validating | ME-10 | MCS v0 approved; MPS, MDS and MTS improvement backlogs agreed | DEC-ME-006, DEC-ME-061 (MCS v0 next after ME-04), DEC-ME-086 (MCS v0 form, `mcs/MCS.md`), DEC-ME-087 (MCS v0 approved), DEC-ME-088 (MPS skill global), DEC-ME-089 (improvement process); EV-028; MCS parts already decided: DEC-ME-045 (record fields), DEC-ME-046 (discount authority), DEC-ME-048 (where records live), DEC-ME-049 (readiness); OQ-005, OQ-009 (closed) |
 | ME-17 | Agents MD and Matt Pocock workflow integration | A | Seeded | — | Agents MD and workflow decisions recorded (HYP-007, OQ-010) | DEC-ME-008, 009, 012; HYP-007; OQ-010 |
 | ME-18 | Institutional memory and future agentic systems | A | Seeded | — | Institutional memory and agentic-readiness framework approved | This repository's structure (DEC-ME-007) |
