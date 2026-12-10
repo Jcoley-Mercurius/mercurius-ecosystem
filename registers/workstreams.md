@@ -28,12 +28,12 @@ Confirmed by the founder on 2026-12-09 (DEC-ME-031).
 | ME-04 | Mercurius Connect and consumer retention | Seeded | ME-02 | DEC-ME-003; HYP-002; OQ-001; EV-015 |
 | ME-05 | Proactive intelligence and Smart Scan | Not started | ME-04 | HYP-002 |
 | ME-06 | Marketplace commerce | Seeded | ME-02 | DEC-ME-002; HYP-001; EV-002 to EV-006; OQ-012 |
-| ME-07 | Mercurius Communities | In discovery | ME-02, ME-10 | DEC-ME-014, DEC-ME-028; HYP-010; HYP-003; OQ-002, OQ-014 to OQ-017, OQ-023; EV-008 to EV-010 |
+| ME-07 | Mercurius Communities | In discovery | ME-02, ME-10 | DEC-ME-014, DEC-ME-028, DEC-ME-054; HYP-010; HYP-003; OQ-002, OQ-014 to OQ-017, OQ-023; EV-008 to EV-010 |
 | ME-08 | Tools and software portfolio | Seeded | ME-02 | DEC-ME-015 to DEC-ME-018; HYP-008; EV-011, EV-017, EV-018; OQ-008; DEC-ME-022, DEC-ME-027 |
 | ME-09 | Solutions and unified commercial catalog | In discovery | ME-02 | DEC-ME-004, DEC-ME-015, DEC-ME-023, DEC-ME-024, DEC-ME-032 to DEC-ME-039; EV-021; OQ-022, OQ-025, OQ-026; HYP-004; OQ-007; EV-012 |
 | ME-10 | Pricing, packaging and Commercial Product Records | In discovery | ME-09, ME-14 | DEC-ME-005, DEC-ME-040 to DEC-ME-049; EV-022; EV-004, EV-006 |
 | ME-11 | Sales Partner Program | Not started | ME-09, ME-10, ME-14 | DEC-ME-010 (no history; scope from scratch); HYP-005, HYP-009 |
-| ME-12 | Go-to-market and distribution | Not started | ME-02, ME-09 | EV-013 |
+| ME-12 | Go-to-market and distribution | In discovery | ME-02, ME-09 | DEC-ME-050 to DEC-ME-055; EV-013, EV-023; OQ-027 |
 | ME-13 | Organizational structure and staffing | Not started | ME-14 | — |
 | ME-14 | Finance, unit economics and bootstrap strategy | Not started | — | DEC-ME-025, DEC-ME-026 (KPIs), DEC-ME-030 (where numbers live); HYP-001, HYP-006; OQ-011, OQ-012, OQ-022 |
 | ME-15 | Shared platform and integration architecture | Not started | ME-04, ME-07, ME-08 | EV-009 (HOA does not book through Marketplace) |
