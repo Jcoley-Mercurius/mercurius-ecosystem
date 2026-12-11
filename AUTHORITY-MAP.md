@@ -8,7 +8,7 @@ Verified as of **2026-12-09**.
 
 - Corporate vision, brand and division architecture.
 - Cross-division commercial policy: catalog, packaging, Commercial Product Records, sales channels and sales compensation (the Mercurius Commercial System, MCS).
-- Company financial framework, organizational roadmap, cross-product roadmap and coordination.
+- Company financial framework, organizational roadmap, cross-product roadmap and coordination. The master roadmap is `roadmap/MASTER-ROADMAP.md` (DEC-ME-112, DEC-ME-113).
 - The company glossary (`CONTEXT.md`) and the company decision, evidence and open-question registers.
 
 ## What it does not own
@@ -45,4 +45,4 @@ Because the Marketplace and HOA repositories are public, company strategy, prici
 ## Coordination
 
 - Tracker: GitHub Issues on this repository.
-- A company-wide GitHub Project, **Mercurius Ecosystem Roadmap**, is deferred until the first Wayfinder map exists and the `gh` token has the `project` scope (DEC-ME-007).
+- A company-wide GitHub Project, **Mercurius Ecosystem Roadmap**, is created as a view of the Track B issues once the `gh` token has the `project` scope and the founder gives the go-ahead (DEC-ME-112, amending DEC-ME-007).
