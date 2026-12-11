@@ -26,6 +26,10 @@ _Avoid_: DNA Home, DNA Home Pro, Harbor Club (outdated)
 The persistent record of one home in Mercurius Connect: its services, Vendors, dates, equipment and warranties. It belongs to the home; the current homeowner controls it and may pass its history to a buyer at sale.
 _Avoid_: Account, profile (for the home's record), DNA
 
+**Smart Scan**:
+A Mercurius Connect capability that identifies a home's equipment from phone photos of labels, model and serial numbers, barcodes or the item itself, and saves it to the Home Record. Not a standalone app. Proposed long-term parts: Asset Scan, Condition Scan, Project Scan (HYP-013).
+_Avoid_: Scanner app, AI inspection (Inspect is a separate Tool)
+
 **Mercurius Communities**:
 The division for property and community management customers: HOAs, CAM managers, property managers, vacation-rental operators, rental owners and commercial property managers.
 
