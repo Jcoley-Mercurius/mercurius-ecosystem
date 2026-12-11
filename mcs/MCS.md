@@ -50,6 +50,7 @@ MCS is the authority for what Mercurius sells, at what price, through which chan
 - **Website:** 50% before work starts, 50% on delivery. **Landing page:** 100% before work starts. (DEC-ME-057)
 - **Hosting and care:** free with a monthly Package; month-to-month for a Website-only client. (DEC-ME-035, DEC-ME-040, DEC-ME-043)
 - **Marketplace onboarding** is done for the client where they may be eligible, with no shortcut to approval and no change to the Platform Fee. (DEC-ME-036)
+- **Names on paperwork:** contracts, invoices and the order form carry the legal name, Mercurius Solutions LLC (registered form to be confirmed), alongside the Mercurius brand. (DEC-ME-109)
 - *Open:* written client agreement or order form (Track B issue #2; needs separate authorization, DEC-ME-011); how clients pay (issue #3).
 
 ## 5. Sales channels
