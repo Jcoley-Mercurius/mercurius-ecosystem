@@ -45,4 +45,4 @@ Because the Marketplace and HOA repositories are public, company strategy, prici
 ## Coordination
 
 - Tracker: GitHub Issues on this repository.
-- A company-wide GitHub Project, **Mercurius Ecosystem Roadmap**, is created as a view of the Track B issues once the `gh` token has the `project` scope and the founder gives the go-ahead (DEC-ME-112, amending DEC-ME-007).
+- The company-wide GitHub Project, **Mercurius Ecosystem Roadmap** (https://github.com/users/Jcoley-Mercurius/projects/1, private, linked to this repository), is a view of the Track B issues with a Horizon field matching the master roadmap. Created 2026-12-10 (DEC-ME-112, amending DEC-ME-007).

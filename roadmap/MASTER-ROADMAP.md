@@ -78,4 +78,4 @@
 ## Keeping it current
 
 - Update at each checkpoint (DEC-ME-060): move finished items out, add new gates, keep citations exact.
-- The GitHub Project is added as a view of the Track B issues once the `project` token scope is added (DEC-ME-112).
+- The GitHub Project, **Mercurius Ecosystem Roadmap** (https://github.com/users/Jcoley-Mercurius/projects/1), is a view of the Track B issues; set each new issue's Horizon to match this document (DEC-ME-112).
