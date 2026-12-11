@@ -17,6 +17,13 @@ Company-level strategy, commercial policy and cross-product coordination for Mer
 - Do not modify any other repository, hosted service, database, deployment, price, agreement or GitHub resource outside this repository without separate explicit founder authorization.
 - No secrets, credentials, customer personal data or private client financials in this repository.
 - Record superseded decisions as superseded; do not delete them.
+- Agents propose; the founder approves. Draft records freely, but commit or push only when the founder asks, and never act alone on pricing, contracts, compensation, financial commitments, production systems, other repositories or outside communication (DEC-ME-107).
+
+## Memory rules (DEC-ME-106)
+
+- **Freshness.** Before a new decision relies on evidence, re-check it if it is older than 30 days and concerns another repository or a hosted service, or older than 90 days and concerns the outside market. Update its "Checked" date when you do.
+- **Conflicts.** A product's own repository wins on that product (`AUTHORITY-MAP.md`). Inside this repository, `registers/decisions.md` wins over `mcs/MCS.md`, `catalog/` and `CONTEXT.md`. A newer decision wins over an older one only if it explicitly amends or supersedes it. Record any other conflict as an open question for the founder; never resolve it silently.
+- **Size.** Keep each register as one file until it can no longer be read in a single pass (about 150 KB). Then split the Approved decisions by year (`registers/decisions-2026.md`, and so on) without changing any ID.
 
 ## Agent skills
 
