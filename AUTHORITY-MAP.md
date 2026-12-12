@@ -25,7 +25,7 @@ Each product repository keeps authority over its own MPS, MDS and MTS records, d
 | MTS | Established, per product | Skill: `~/.agents/skills/mercurius-technology-system`. Records: each product's `mts/` |
 | MCS | **v0 approved** (DEC-ME-006, DEC-ME-087) | `mcs/MCS.md` in this repository (DEC-ME-086); whether it later becomes separately versioned is OQ-005. Commercial Product Records: `catalog/`, indexed by `catalog/README.md` (DEC-ME-048) |
 | REA | **Established** (DEC-ME-114); Playbook v1.0 approved (DEC-ME-116) | `research/reverse-engineering/REA-PLAYBOOK.md`, register `REA-REGISTER.md`. Supplies evidence to MPS, MDS, MTS and MCS; decides nothing itself |
-| SEO Playbook | Not located (OQ-038) | — |
+| SEO Playbook | **Approved** v0.1 Foundation Edition, 2026-12-08 (founder statement; DEC-ME-118); owned by Mercurius Solutions | Founder's ChatGPT "SEO Workflows and Research" workspace; canonical location pending (issue #10). REA supplies research to it and holds no SEO delivery authority |
 | Agents MD | Established, per repository | Each repository's `AGENTS.md` (DEC-ME-009). Templates: `AGENTS-TEMPLATE.md` inside the MDS and MTS skills |
 
 ## Product repositories

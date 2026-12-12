@@ -1,6 +1,6 @@
 # Promotion request: REA-OPP-NNN <opportunity>
 
-<!-- Template: REA Playbook §7. An agent drafts this; the founder decides. The decision is recorded in registers/decisions.md (proposed, OQ-037). -->
+<!-- Template: REA Playbook §7. An agent drafts this; the founder decides. The decision is recorded as a DEC-ME entry in registers/decisions.md citing the REA-INV and REA-OPP IDs, without repeating research content (DEC-ME-117). -->
 
 **Prepared by / date:** <agent>, <YYYY-MM-DD>
 **Opportunity:** <link to REA-OPP-…>   **Score:** <nn/100, provisional ratings if any>
@@ -36,4 +36,4 @@ Promote, defer or reject **<opportunity>** for discovery in **<repository>**. Pr
 
 ## Founder decision
 
-<Quoted statement and date, copied into the DEC-ME entry.>
+<Quoted statement and date, copied into the DEC-ME entry (DEC-ME-117).>

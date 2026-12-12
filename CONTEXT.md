@@ -68,6 +68,10 @@ The authority for how a product is built, integrated, secured and operated.
 **Mercurius Commercial System (MCS)**:
 The authority for what Mercurius sells, at what price, through which channels, and on what economics.
 
+**Mercurius SEO Playbook**:
+Mercurius Solutions' framework for repeatable SEO delivery, research adoption, measurement, client case studies and profitability (DEC-ME-118). Separate from REA, which supplies research to it.
+_Avoid_: SEO system, SEO standard
+
 **Agents MD**:
 A repository's `AGENTS.md`: the file an agent reads at the start of every session in that repository. Not a separate company-wide document.
 _Avoid_: Agent standard, agents manual

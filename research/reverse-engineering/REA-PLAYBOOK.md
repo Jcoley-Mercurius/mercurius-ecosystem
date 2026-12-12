@@ -1,8 +1,8 @@
-# Mercurius Reverse Engineering & Analysis (REA) Playbook v1.0
+# Mercurius Reverse Engineering & Analysis (REA) Playbook v1.1
 
-**Status:** Approved as written, 2026-12-12 (DEC-ME-116). REA established by DEC-ME-114.
+**Status:** v1.0 approved as written, 2026-12-12 (DEC-ME-116). v1.1 brings §4.2, §7 and §10 into line with DEC-ME-117 and DEC-ME-118 (change log, §13). REA established by DEC-ME-114.
 **Date:** 2026-12-12
-**Authority:** DEC-ME-114 (discipline), DEC-ME-116 (this text). `registers/decisions.md` wins if this document differs from it (DEC-ME-106).
+**Authority:** DEC-ME-114 (discipline), DEC-ME-116 (v1.0 text), DEC-ME-117 and DEC-ME-118 (v1.1 changes). `registers/decisions.md` wins if this document differs from it (DEC-ME-106).
 **Register:** [`REA-REGISTER.md`](REA-REGISTER.md). **Templates:** [`templates/`](templates/).
 
 ---
@@ -115,6 +115,8 @@ Investigations use the first three statuses, plus Deferred and Rejected. Opportu
 
 The owning repository is authoritative for Specified and Implemented; the register only mirrors them by link.
 
+**Merged into REA-…** marks a register row found to duplicate another record. No separate record is kept, and the ID is never reused (founder direction, 2026-12-12, EV-036).
+
 ## 5. Evidence standards
 
 ### 5.1 Evidence classes
@@ -174,7 +176,8 @@ Every opportunity record answers these before it can be scored:
 
 - An agent prepares a **promotion request** (`templates/promotion-request.md`) for each opportunity at **Reviewed**: summary, score, evidence, gates, the owning repository, the first discovery step and the success measure.
 - The founder decides: promote, defer (with trigger) or reject (with reason).
-- **Proposed recording (OQ-037):** each promotion, deferral or rejection is recorded as a `DEC-ME-` entry in `registers/decisions.md`, quoting the founder's statement and date, so there is one decision register. The REA register links the entry.
+- **Recording (DEC-ME-117):** each formal promotion, deferral or rejection is a `DEC-ME-` entry in `registers/decisions.md` under its existing conventions: next number, the founder's quoted statement and date, the `REA-INV-` and `REA-OPP-` IDs, and no research content repeated. Routine findings and recommendations get no DEC-ME entry until the founder decides them. The REA register links the entry; deferred and rejected opportunities stay visible there.
+- Product-level approvals that follow a promotion stay in the owning repository's own record (for example Marketplace `governance/OWNER-APPROVALS.md`; HOA `docs/product/decisions.md`).
 - After promotion, the owning repository gets an issue under its own rules, linking back to the opportunity record. Its contents follow §9 (public repositories never receive company strategy, pricing analysis or compensation material).
 
 ## 8. Opportunity scoring
@@ -238,7 +241,7 @@ Gap matrices and promotion requests are sections of, or attachments to, their in
 | **MDS** (per product) | Interaction patterns, accessibility observations, design improvements | Same, labelled D2; never a copied interface |
 | **MTS** (per product) | Publicly documented integration patterns, standards, technical requirements | Same, labelled D4; never claims about private architecture |
 | **MCS** (`mcs/MCS.md`) | Pricing, packaging, positioning, sales and retention evidence | A promotion or MCS decision in `registers/decisions.md`; the MCS section is updated in the same commit (DEC-ME-086). No price changes without the founder's quoted approval |
-| **SEO Playbook** | Search, content and marketing intelligence | Location not found on 2026-12-12 (OQ-038). Until it is located, D1 and D5 findings about search and content are tagged `seo` in the register |
+| **Mercurius SEO Playbook** (Mercurius Solutions, v0.1 Foundation Edition, DEC-ME-118) | Relevant marketing and search research | Findings tagged `seo` in the register are offered to the SEO Playbook's owner. REA holds no SEO delivery authority. Its canonical location is pending (issue #10); until then the handoff is to the founder |
 | **`AGENTS.md`** (this repository; product repositories by their own change) | How agents handle research, authority and evidence | This repository's `AGENTS.md` points here. A product repository adds a pointer only by a separate change in that repository |
 | **Operating-system gaps** | A gap or conflict in MPS, MDS, MTS or MCS found during research | An `[OS] <system>: <gap>` issue in this repository (DEC-ME-089) |
 
@@ -270,3 +273,8 @@ Once a quarter, alongside the `[OS]` review from April 2027 (DEC-ME-089), the fo
 ## 13. Changing this playbook
 
 Changes are proposed as a pull request or `[OS]` issue and take effect when the founder approves them in a recorded decision. Version numbers follow the approval: v1.0 on approval of this text, v1.1 and so on after.
+
+| Version | Date | Change | Authority |
+|---|---|---|---|
+| 1.0 | 2026-12-12 | First approved text | DEC-ME-116 |
+| 1.1 | 2026-12-12 | §7: promotion records settled. §10: SEO Playbook identified as a separate Mercurius Solutions framework. §4.2: "Merged into" marker for duplicate register rows | DEC-ME-117, DEC-ME-118; founder direction in EV-036 |
