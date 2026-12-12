@@ -17,6 +17,8 @@ This repository records what the company has decided, why, on what evidence, and
 | [`registers/evidence.md`](registers/evidence.md) | Sources that decisions and hypotheses rest on |
 | [`registers/open-questions.md`](registers/open-questions.md) | Unresolved questions, who owns them, what they block |
 | [`registers/workstreams.md`](registers/workstreams.md) | Strategic discovery workstreams ME-01 to ME-18 |
+| [`research/`](research/) | Dated research inputs (none approved by being here) |
+| [`research/reverse-engineering/`](research/reverse-engineering/) | REA Playbook, register, templates and investigations (DEC-ME-114) |
 | [`sources/`](sources/) | Founder-supplied source documents, kept verbatim |
 | [`docs/agents/`](docs/agents/) | Issue tracker, triage labels and glossary conventions for the workflow skills |
 

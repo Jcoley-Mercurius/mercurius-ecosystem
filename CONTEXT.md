@@ -68,9 +68,31 @@ The authority for how a product is built, integrated, secured and operated.
 **Mercurius Commercial System (MCS)**:
 The authority for what Mercurius sells, at what price, through which channels, and on what economics.
 
+**Mercurius SEO Playbook**:
+Mercurius Solutions' framework for repeatable SEO delivery, research adoption, measurement, client case studies and profitability (DEC-ME-118). Separate from REA, which supplies research to it.
+_Avoid_: SEO system, SEO standard
+
 **Agents MD**:
 A repository's `AGENTS.md`: the file an agent reads at the start of every session in that repository. Not a separate company-wide document.
 _Avoid_: Agent standard, agents manual
+
+## Research
+
+**Reverse Engineering & Analysis (REA)**:
+The company discipline that turns outside research on competitors, products and markets into independently engineered, evidence-backed Mercurius improvements (DEC-ME-114). It supplies evidence to MPS, MDS, MTS and MCS and decides nothing itself.
+_Avoid_: Competitive intel (alone), teardown (for the discipline as a whole)
+
+**REA Investigation**:
+One piece of REA research with a stable `REA-INV-` ID, a depth (Level 1, 2 or 3) and the dimensions it covers.
+_Avoid_: Study, report (for the record as a whole)
+
+**Opportunity**:
+A possible Mercurius improvement drawn from an REA Investigation, with a stable `REA-OPP-` ID and a score. Not scope and not a commitment.
+_Avoid_: Feature request, backlog item
+
+**Promotion**:
+The founder's decision that an Opportunity may enter discovery in the repository that owns it. It does not authorize a specification, build, price or launch.
+_Avoid_: Approval (for implementation), greenlight
 
 ## Commercial
 
