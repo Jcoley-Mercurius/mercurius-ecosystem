@@ -1,8 +1,8 @@
 # Mercurius Reverse Engineering & Analysis (REA) Playbook v1.0
 
-**Status:** Proposed, awaiting founder approval of the text (OQ-036). Establishing REA as a discipline is approved (DEC-ME-114); this document's rules, weights and thresholds are not settled until the founder approves them.
+**Status:** Approved as written, 2026-12-12 (DEC-ME-116). REA established by DEC-ME-114.
 **Date:** 2026-12-12
-**Authority:** DEC-ME-114. `registers/decisions.md` wins if this document differs from it (DEC-ME-106).
+**Authority:** DEC-ME-114 (discipline), DEC-ME-116 (this text). `registers/decisions.md` wins if this document differs from it (DEC-ME-106).
 **Register:** [`REA-REGISTER.md`](REA-REGISTER.md). **Templates:** [`templates/`](templates/).
 
 ---

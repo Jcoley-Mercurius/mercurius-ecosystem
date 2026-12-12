@@ -21,7 +21,7 @@ Company-level strategy, commercial policy and cross-product coordination for Mer
 
 ## Research (REA, DEC-ME-114)
 
-- Competitive, market and product research follows `research/reverse-engineering/REA-PLAYBOOK.md` (proposed v1.0, OQ-036) and is indexed in `research/reverse-engineering/REA-REGISTER.md`. Check the register before starting research, so nothing is duplicated.
+- Competitive, market and product research follows `research/reverse-engineering/REA-PLAYBOOK.md` (v1.0, approved by DEC-ME-116) and is indexed in `research/reverse-engineering/REA-REGISTER.md`. Check the register before starting research, so nothing is duplicated.
 - Label every consequential finding with its evidence class (Playbook §5). Never state a competitor's private architecture, schema, APIs or undisclosed rules as fact. Public information only; no bypassing logins, paywalls or licence terms.
 - A score never authorizes anything. Promotion is the founder's decision and authorizes discovery only, not implementation (DEC-ME-011, DEC-ME-107).
 - Strategy, pricing analysis and scores stay here. A public product repository receives only a product-level issue after promotion.

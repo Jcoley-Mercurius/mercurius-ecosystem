@@ -10,7 +10,7 @@ Classification: **Public** (in a public repository), **Internal** (private to Me
 |---|---|---|---|---|---|
 | EV-001 | Master Initiative Brief V3.0 | `sources/2026-12-09-master-initiative-brief-v3.md` | 2026-12-09 | Internal | DEC-ME-001 to 006, 011, 012; HYP-001 to 007 |
 | EV-020 | Founder statement that Mercurius Solutions is the company's LLC name | Claude Code session, 2026-12-09 | 2026-12-09 | Internal | The legal entity is the LLC named Mercurius Solutions (exact registered form not yet confirmed). Supports DEC-ME-029, OQ-024. |
-| EV-035 | REA Foundation v1.0 instruction | `sources/2026-12-12-rea-foundation-v1.md` | 2026-12-12 | Internal | DEC-ME-114, DEC-ME-115; the proposed REA Playbook (OQ-036) |
+| EV-035 | REA Foundation v1.0 instruction | `sources/2026-12-12-rea-foundation-v1.md` | 2026-12-12 | Internal | DEC-ME-114, DEC-ME-115; the REA Playbook v1.0, approved as written (DEC-ME-116) |
 
 ## Marketplace (`mercurius-marketplace-next`, `origin/main` @ `44ed5c6`)
 

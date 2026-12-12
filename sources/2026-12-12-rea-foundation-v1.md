@@ -1,7 +1,7 @@
 ---
 source: Founder (Josh Coley), supplied in a Claude Code session
 received: 2026-12-12
-status: Verbatim founder source. Approved items are recorded in registers/decisions.md (DEC-ME-114, DEC-ME-115); everything else, including the scorecard weights and thresholds, is proposed in research/reverse-engineering/REA-PLAYBOOK.md for founder approval (OQ-036).
+status: Verbatim founder source. Approved items are recorded in registers/decisions.md (DEC-ME-114, DEC-ME-115). The Playbook written from it, including the scorecard weights and thresholds, was approved as written on 2026-12-12 (DEC-ME-116).
 ---
 
 # Mercurius Reverse Engineering & Analysis (REA) — Foundation v1.0
