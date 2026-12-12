@@ -19,6 +19,13 @@ Company-level strategy, commercial policy and cross-product coordination for Mer
 - Record superseded decisions as superseded; do not delete them.
 - Agents propose; the founder approves. Draft records freely, but commit or push only when the founder asks, and never act alone on pricing, contracts, compensation, financial commitments, production systems, other repositories or outside communication (DEC-ME-107).
 
+## Research (REA, DEC-ME-114)
+
+- Competitive, market and product research follows `research/reverse-engineering/REA-PLAYBOOK.md` (proposed v1.0, OQ-036) and is indexed in `research/reverse-engineering/REA-REGISTER.md`. Check the register before starting research, so nothing is duplicated.
+- Label every consequential finding with its evidence class (Playbook §5). Never state a competitor's private architecture, schema, APIs or undisclosed rules as fact. Public information only; no bypassing logins, paywalls or licence terms.
+- A score never authorizes anything. Promotion is the founder's decision and authorizes discovery only, not implementation (DEC-ME-011, DEC-ME-107).
+- Strategy, pricing analysis and scores stay here. A public product repository receives only a product-level issue after promotion.
+
 ## Memory rules (DEC-ME-106)
 
 - **Freshness.** Before a new decision relies on evidence, re-check it if it is older than 30 days and concerns another repository or a hosted service, or older than 90 days and concerns the outside market. Update its "Checked" date when you do.
